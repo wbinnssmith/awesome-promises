@@ -91,6 +91,7 @@ Native and strictly spec-compliant promises are awesome for compatibility, futur
 * [p-all](https://github.com/sindresorhus/p-all) - Run promise-returning & async functions concurrently with optional limited concurrency
 * [p-limit](https://github.com/sindresorhus/p-limit) - Run multiple promise-returning & async functions with limited concurrency
 * [p-times](https://github.com/sindresorhus/p-times) - Run promise-returning & async functions a specific number of times concurrently
+* [BloodPressure (@viktosou/bloodpressure)](https://github.com/z99wE/BloodPressure) - Adaptive concurrency limiter with backpressure: the limit follows live CPU/memory/event-loop-lag through a native Blood policy; zero dependencies, native addon + WASM.
 * [p-catch-if](https://github.com/sindresorhus/p-catch-if) - Conditional promise catch handler
 * [p-time](https://github.com/sindresorhus/p-time) - Measure the time a promise takes to resolve
 * [p-log](https://github.com/sindresorhus/p-log) - Log the value/error of a promise
